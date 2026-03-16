@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Outputs
+output/
+leads_*.csv
+leads_*.json
+output.csv
+output.json
+sample-output.csv
+sample-output.json
+
+# Tooling
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+
+#AI
+GEMINI.md
